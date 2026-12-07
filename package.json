@@ -34,7 +34,6 @@
     "vite": "^6.2.3"
   },
   "overrides": {
-    "@grpc/grpc-js": "1.13.6",
-    "qs": "6.16.0"
+    "@grpc/grpc-js": "1.13.6"
   }
 }
